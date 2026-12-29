@@ -1,6 +1,16 @@
-MOSTAFA AHMED ANWAR ELHANAFY — PORTFOLIO
-Open index.html in a browser to preview.
-Upload the contents of this folder to a GitHub repository and enable GitHub Pages from Settings > Pages.
-The AI & Data Science CV PDF is linked from the home page.
-Project links are included where a repository URL was known. Items without a direct repository link are clearly marked.
-Before publishing, verify the LinkedIn URL, expected graduation year, certificate titles/status, and contact details.
+MOSTAFA AHMED ANWAR ELHANAFY — SINGLE-PAGE PORTFOLIO
+Files:
+- index.html (single-page website)
+- style.css
+- script.js
+- assets/mostafa-profile.jpg (portrait supplied by the owner)
+- Mostafa_Ahmed_Anwar_AI_Data_Science_CV.pdf
+- Mostafa_Ahmed_Anwar_AI_Data_Science_CV.docx
+
+To update the existing GitHub Pages site:
+1. Open repository MostafaAnwar14605/Mostafa_Portfolio.
+2. Upload/replace index.html, style.css, script.js, and the assets folder.
+3. Keep the CV PDF in the repository root so the download link works.
+4. Commit changes to main. GitHub Pages will redeploy automatically.
+
+Check the expected graduation year and certificate status before publishing. The education section intentionally asks to confirm the graduation year rather than publishing an unverified date.
